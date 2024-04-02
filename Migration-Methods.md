@@ -94,6 +94,23 @@ renameTable("PRODUCTS", "PRODUCTS_NEW");
 ```
 
 
+## Method: addTableColumns()
+
+### Description
+The `addTableColumns()` method is a utility function used in database migration to add new columns to an existing database table.
+
+### Parameters
+- `tableName` (String): The name of the table to which the new columns will be added.
+- `columnDefinitions` (Consumer<TableBuilder>): A consumer functional interface that accepts a `TableBuilder` object. You can use this object to define the columns of the table using the Schema Forge API provided by the `TableBuilder`.
+
+### Method Definition
+```java
+public void addTableColumns(String tableName, Consumer<TableBuilder> columnDefinitions) {
+    // Implementation of addTableColumns method
+}
+```
+
+
 
 
 
