@@ -15,10 +15,10 @@ public String createTable(String tableName, Consumer<TableBuilder> columnDefinit
 ```
 ### Example Method Usage: Creating a Table
 
-### Description
 The following example demonstrates the creation of a database table named "PRODUCTS" with various columns using the `createTable()` method.
 
 ### Code Example
+
 ```java
 createTable("PRODUCTS", table -> {
     table.addStringColumn("name").nullable(false).defaultValue("");
