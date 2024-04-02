@@ -139,7 +139,7 @@ The `dropTableColumns()` method is a utility function used in database migration
 
 ### Parameters
 - `tableName` (String): The name of the table from which the columns will be dropped.
-- `columnDefinitions` (Consumer<TableBuilder>): A consumer functional interface that accepts a `TableBuilder` object. Developers can use this object to specify the columns to be dropped using the fluent API provided by the `TableBuilder`.
+- `columnDefinitions` (Consumer<TableBuilder>): A consumer functional interface that accepts a `TableBuilder` object. You can use this object to specify the columns to be dropped using the fluent API provided by the `TableBuilder`.
 
 ### Method Definition
 ```java
