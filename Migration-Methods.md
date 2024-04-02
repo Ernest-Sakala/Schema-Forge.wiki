@@ -158,11 +158,7 @@ The following example demonstrates the adding of columns  of a database table na
 
 ```java
 dropTableColumns("PRODUCTS", table -> {
-    table.addStringColumn("name");
-    table.addStringColumn("description");
-    table.addStringColumn("category");
-    table.addStringColumn("sku");
- 
+    table.addTableColumnNames(new String{"name","quantity"}); 
 });
 ```
 
