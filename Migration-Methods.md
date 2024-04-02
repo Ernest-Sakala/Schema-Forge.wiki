@@ -16,3 +16,28 @@ The `createTable()` method is a utility method used in database migration script
 public String createTable(String tableName, Consumer<TableBuilder> columnDefinitions) {
     // Implementation of createTable method
 }
+
+
+## Example: Creating a Table
+
+### Description
+The following example demonstrates the creation of a database table named "PRODUCTS_USER_REDIFINED" with various columns using the `createTable()` method.
+
+### Code Example
+```java
+createTable("PRODUCTS_USER_REDIFINED", new Consumer<TableBuilder>() {
+    @Override
+    public void accept(TableBuilder table) {
+        table.addStringColumn("name").nullable(false).defaultValue("");
+        table.addStringColumn("description");
+        table.addStringColumn("category").nullable(false);
+        table.addStringColumn("sku").nullable(false);
+        table.addStringColumn("stock");
+        table.addBooleanColumn("status").nullable(false);
+        table.addStringColumn("color").nullable(false);
+        table.addStringColumn("size").nullable(false);
+        table.addDoubleColumn("weight");
+        table.addStringColumn("manufacturer");
+    }
+});
+
