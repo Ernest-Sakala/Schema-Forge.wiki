@@ -62,6 +62,35 @@ dropTable("PRODUCTS")
 ```
 
 
+## Method: renameTable()
+
+### Description
+The `renameTable()` method is a utility function used in database migration to rename a database table.
+
+### Parameters
+- `oldTableName` (String): The current name of the table to be renamed.
+- `newTableName` (String): The desired new name for the table.
+
+### Method Definition
+```java
+public String renameTable(String oldTableName, String newTableName) {
+    // Implementation of renameTable method
+}
+
+### Example Method Usage: Renaming a Table
+
+The following example demonstrates the renaming of the table PRODUCTS using the  `renameTable()` method.
+
+### Code Example
+
+```java
+
+renameTable("PRODUCTS", "PRODUCTS_NEW");
+
+
+```
+
+
 
 
 
