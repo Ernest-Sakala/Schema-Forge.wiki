@@ -51,7 +51,7 @@ public String dropTable(String tableName) {
 ```
 ### Example Method Usage: Dropping a Table
 
-The following example demonstrates the dropping of the table PRODUCTS using the  `createTable()` method.
+The following example demonstrates the dropping of the table PRODUCTS using the  `dropTable()` method.
 
 ### Code Example
 
