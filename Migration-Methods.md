@@ -110,6 +110,27 @@ public void addTableColumns(String tableName, Consumer<TableBuilder> columnDefin
 }
 ```
 
+### Example Method Usage: Adding columns to a Table
+
+The following example demonstrates the adding of columns  of a database table named "PRODUCTS" with various columns using the `addTableColumns()` method.
+
+### Code Example
+
+```java
+addTableColumns("PRODUCTS", table -> {
+    table.addStringColumn("name").nullable(false).defaultValue("");
+    table.addStringColumn("description");
+    table.addStringColumn("category").nullable(false);
+    table.addStringColumn("sku").nullable(false);
+    table.addStringColumn("stock");
+    table.addBooleanColumn("status").nullable(false);
+    table.addStringColumn("color").nullable(false);
+    table.addStringColumn("size").nullable(false);
+    table.addDoubleColumn("weight");
+    table.addStringColumn("manufacturer");
+});
+```
+
 
 
 
