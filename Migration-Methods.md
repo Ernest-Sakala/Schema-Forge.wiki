@@ -35,40 +35,30 @@ createTable("PRODUCTS", table -> {
 ```
 
 
-## Method: createTable()
+## Method: dropTable()
 
 ### Description
-The `createTable()` method is a utility method used in database migration to create new database tables. This method enables developers to define the structure of a new table including its columns, data types, constraints, and indexes using a schema forge API.
+The `dropTable()` method is a utility method used in database migration to drop a database table. 
 
 ### Parameters
-- `tableName` (String): The name of the table to be created.
-- `columnDefinitions` (Consumer<TableBuilder>): A consumer functional interface that accepts a `TableBuilder` object. Developers can use this object to define the columns of the table using the Schema Forge API provided by the `TableBuilder`.
+- `tableName` (String): The name of the table to be drop.
 
 ### Method Definition
 ```java
-public String createTable(String tableName, Consumer<TableBuilder> columnDefinitions) {
-    // Implementation of createTable method
+public String dropTable(String tableName) {
+    // Implementation of dropTable method
 }
 ```
-### Example Method Usage: Creating a Table
+### Example Method Usage: Dropping a Table
 
-The following example demonstrates the creation of a database table named "PRODUCTS" with various columns using the `createTable()` method.
+The following example demonstrates the dropping of the table PRODUCTS using the  `createTable()` method.
 
 ### Code Example
 
 ```java
-createTable("PRODUCTS", table -> {
-    table.addStringColumn("name").nullable(false).defaultValue("");
-    table.addStringColumn("description");
-    table.addStringColumn("category").nullable(false);
-    table.addStringColumn("sku").nullable(false);
-    table.addStringColumn("stock");
-    table.addBooleanColumn("status").nullable(false);
-    table.addStringColumn("color").nullable(false);
-    table.addStringColumn("size").nullable(false);
-    table.addDoubleColumn("weight");
-    table.addStringColumn("manufacturer");
-});
+
+dropTable("PRODUCTS")
+
 ```
 
 
