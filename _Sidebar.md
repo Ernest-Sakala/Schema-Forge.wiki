@@ -1,4 +1,0 @@
-**Schema Forge**
-
-* [Installation]()
-
