@@ -13,7 +13,7 @@ public String createTable(String tableName, Consumer<TableBuilder> columnDefinit
     // Implementation of createTable method
 }
 ```
-## Example: Creating a Table
+### Example: Creating a Table
 
 ### Description
 The following example demonstrates the creation of a database table named "PRODUCTS" with various columns using the `createTable()` method.
