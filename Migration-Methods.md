@@ -132,6 +132,40 @@ addTableColumns("PRODUCTS", table -> {
 ```
 
 
+## Method: dropTableColumns()
+
+### Description
+The `dropTableColumns()` method is a utility function used in database migration to drop columns from an existing database table.
+
+### Parameters
+- `tableName` (String): The name of the table from which the columns will be dropped.
+- `columnDefinitions` (Consumer<TableBuilder>): A consumer functional interface that accepts a `TableBuilder` object. Developers can use this object to specify the columns to be dropped using the fluent API provided by the `TableBuilder`.
+
+### Method Definition
+```java
+public void dropTableColumns(String tableName, Consumer<TableBuilder> columnDefinitions) {
+    // Implementation of dropColumns method
+}
+
+```
+
+### Example Method Usage: Adding columns to a Table
+
+The following example demonstrates the adding of columns  of a database table named "PRODUCTS" with various columns using the `dropTableColumns()` method.
+
+
+### Code Example
+
+```java
+dropTableColumns("PRODUCTS", table -> {
+    table.addStringColumn("name");
+    table.addStringColumn("description");
+    table.addStringColumn("category");
+    table.addStringColumn("sku");
+ 
+});
+```
+
 
 
 
