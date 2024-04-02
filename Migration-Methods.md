@@ -7,13 +7,13 @@ The `createTable()` method is a utility method used in database migration to cre
 - `tableName` (String): The name of the table to be created.
 - `columnDefinitions` (Consumer<TableBuilder>): A consumer functional interface that accepts a `TableBuilder` object. Developers can use this object to define the columns of the table using the Schema Forge API provided by the `TableBuilder`.
 
-### Usage
+### Method Definition
 ```java
 public String createTable(String tableName, Consumer<TableBuilder> columnDefinitions) {
     // Implementation of createTable method
 }
 ```
-### Example: Creating a Table
+### Example Method Usage: Creating a Table
 
 ### Description
 The following example demonstrates the creation of a database table named "PRODUCTS" with various columns using the `createTable()` method.
