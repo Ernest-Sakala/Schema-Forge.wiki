@@ -77,6 +77,9 @@ public String renameTable(String oldTableName, String newTableName) {
     // Implementation of renameTable method
 }
 
+```
+
+
 ### Example Method Usage: Renaming a Table
 
 The following example demonstrates the renaming of the table PRODUCTS using the  `renameTable()` method.
