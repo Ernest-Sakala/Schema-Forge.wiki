@@ -7,3 +7,10 @@ The `migrate` command is used to perform database migrations within a Maven proj
 ## Syntax
 ```bash
 mvn forge:migrate [options]
+
+```
+## Example
+```bash
+mvn plugin-name:migrate -Dmigration=CreateUserMigration
+
+```
