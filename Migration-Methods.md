@@ -20,18 +20,30 @@ The following example demonstrates the creation of a database table named "PRODU
 ### Code Example
 
 ```java
-createTable("PRODUCTS", table -> {
-    table.addStringColumn("name").nullable(false).defaultValue("");
-    table.addStringColumn("description");
-    table.addStringColumn("category").nullable(false);
-    table.addStringColumn("sku").nullable(false);
-    table.addStringColumn("stock");
-    table.addBooleanColumn("status").nullable(false);
-    table.addStringColumn("color").nullable(false);
-    table.addStringColumn("size").nullable(false);
-    table.addDoubleColumn("weight");
-    table.addStringColumn("manufacturer");
-});
+
+@Component
+public class ProductMigration implements Migration {
+
+
+      @Override
+    public String forgeSchema() {
+         return new SchemaBuilder().createTable("PRODUCTS", table -> {
+            table.addStringColumn("name").nullable(false).defaultValue("");
+            table.addStringColumn("description");
+            table.addStringColumn("category").nullable(false);
+            table.addStringColumn("sku").nullable(false);
+            table.addStringColumn("stock");
+            table.addBooleanColumn("status").nullable(false);
+            table.addStringColumn("color").nullable(false);
+            table.addStringColumn("size").nullable(false);
+            table.addDoubleColumn("weight");
+            table.addStringColumn("manufacturer");
+        });
+     }
+
+    // more code
+
+}
 ```
 
 
