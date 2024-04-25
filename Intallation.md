@@ -35,7 +35,7 @@ Copy the following plugin dependency  and paste it into your `pom.xml` plugin se
 forge.url=jdbc:postgresql://localhost:5432/schemaforgebetatest        # JDBC URL for the database
 forge.database=POSTGRESQL       # Database type (POSTGRESQL, MYSQL) only supports these at the moment
 forge.username=postgres         # Username for the database
-forge.password=ernest13579!     # Password for the database
+forge.password=password     # Password for the database
 forge.command=migrate           # Command to execute (e.g., migrate, revert,etc.)
 forge.value=all                 # Value for the command (e.g., all, specific migration name, etc.)
 
