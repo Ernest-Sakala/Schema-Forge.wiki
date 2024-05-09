@@ -74,12 +74,14 @@ The following example demonstrates the dropping of the table PRODUCTS using the 
 public class ProductMigration implements Migration {
 
 
+    
+    
     @Override
-    public String forgeSchema() {
+    public String revert() {
         return new SchemaBuilder().dropTable("PRODUCTS");
     }
 
-    // more code
+ 
 
 }
     
