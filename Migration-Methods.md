@@ -69,7 +69,21 @@ The following example demonstrates the dropping of the table PRODUCTS using the 
 
 ```java
 
-dropTable("PRODUCTS")
+
+@Component
+public class ProductMigration implements Migration {
+
+
+    @Override
+    public String forgeSchema() {
+        return new SchemaBuilder().dropTable("PRODUCTS");
+    }
+
+    // more code
+
+}
+    
+    
 
 ```
 
@@ -100,7 +114,20 @@ The following example demonstrates the renaming of the table PRODUCTS using the 
 
 ```java
 
-renameTable("PRODUCTS", "PRODUCTS_NEW");
+@Component
+public class ProductMigration implements Migration {
+
+    
+
+    @Override
+    public String forgeSchema() {
+        return new SchemaBuilder().renameTable("PRODUCTS", "PRODUCTS_NEW");
+    }
+
+
+
+    // more code
+}
 
 
 ```
@@ -129,18 +156,33 @@ The following example demonstrates the adding of columns  of a database table na
 ### Code Example
 
 ```java
-addTableColumns("PRODUCTS", table -> {
-    table.addStringColumn("name").nullable(false).defaultValue("");
-    table.addStringColumn("description");
-    table.addStringColumn("category").nullable(false);
-    table.addStringColumn("sku").nullable(false);
-    table.addStringColumn("stock");
-    table.addBooleanColumn("status").nullable(false);
-    table.addStringColumn("color").nullable(false);
-    table.addStringColumn("size").nullable(false);
-    table.addDoubleColumn("weight");
-    table.addStringColumn("manufacturer");
-});
+
+@Component
+public class AddColumnsProductMigration implements Migration {
+
+
+    @Override
+    public String forgeSchema() {
+        
+      return new SchemaBuilder().addTableColumns("PRODUCTS", table -> {
+            table.addStringColumn("name").nullable(false).defaultValue("");
+            table.addStringColumn("description");
+            table.addStringColumn("category").nullable(false);
+            table.addStringColumn("sku").nullable(false);
+            table.addStringColumn("stock");
+            table.addBooleanColumn("status").nullable(false);
+            table.addStringColumn("color").nullable(false);
+            table.addStringColumn("size").nullable(false);
+            table.addDoubleColumn("weight");
+            table.addStringColumn("manufacturer");
+        });
+
+    }
+    
+    
+    // more code 
+
+}
 ```
 
 
